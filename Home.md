@@ -1,6 +1,9 @@
 # Team and Title Details
 This is my pass task 3.1 team.
-![](wiki/Koala.jpg)
+![](wiki/battleship.jpg)
+Team Leader:SinChengChen
+UI Designer:Stevensie95
+Program Designer:YangTeo
 ***
 
 # Overview of the gameplay
