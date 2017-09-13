@@ -1,2 +1,2 @@
-# team and Title Details
+# Team and Title Details
 This is my pass task 3.1 team.
