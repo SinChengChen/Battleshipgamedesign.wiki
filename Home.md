@@ -1,6 +1,6 @@
 # Team and Title Details
 This is my pass task 3.1 team.
-
+![](wiki/koala.jpg)
 ***
 
 # Overview of the gameplay
