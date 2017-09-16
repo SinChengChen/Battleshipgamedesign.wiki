@@ -31,7 +31,7 @@ An advanced sonar apprehend which creates explode effects.
 # Game screens and flow
 
 ***
-![](wiki/battheship_gameflow.png)
+![](wiki/battleship_gameflow.png)
 ![](wiki/battleship_gamescreen.png)
 
 # user Interface
