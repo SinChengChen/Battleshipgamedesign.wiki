@@ -56,3 +56,16 @@ After finished the positioning of ships, the game will proceed in a series of ro
 ***
 
 # Asset
+Pictures
+1. Main Menu background image
+2. Loading screen background image
+3. Grid board texture image
+4. Different kinds of ships images
+5. Buttons images(play button, reset button, etc)
+Sounds
+1. Background music
+2. Error sound track
+3. Ship get hit sound track
+4. Ship sink sound track
+5. Miss sound track
+6. Winner sound track
