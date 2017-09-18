@@ -48,6 +48,9 @@ The image below is the user interface of battleship. We can see have five ship t
 ![](wiki/battleship_ui.png)
 
 # Gameplay
+The game is played by two players, each player has 2 grids, and each grid is typically square and 10x10. One of the grids is used to record the ships which are arranged by the player and the shots by the opponent, and the other grid is used to record their own shots. Each player needs to arrange their ships secretly on the primary grid before the game begins. Different kinds of ships occupy a number of squares on the grid, and they can be arranged in horizontally or vertically but cannot overlap with each other. The numbers of ships allowed and its squares occupied may vary depending on the rules. The image below shows the grids which all the players have.
+![](wiki/grid.PNG)
+After finished the positioning of ships, the game will proceed in a series of rounds. Each player takes a turn to mark a target square on the opponent’s grid. If the marked square is occupied by a ship, the square will be drawn a red cross, otherwise, the square will be drawn a black cross. When all the squares of ship have been marked, the ship sinks. If all of the player’s ships have been sunk, their opponent wins.
 
 ***
 
