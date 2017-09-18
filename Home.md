@@ -62,6 +62,7 @@ Pictures
 3. Grid board texture image
 4. Different kinds of ships images
 5. Buttons images(play button, reset button, etc)
+
 Sounds
 1. Background music
 2. Error sound track
