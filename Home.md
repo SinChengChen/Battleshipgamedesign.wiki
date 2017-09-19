@@ -17,7 +17,9 @@ Battleship is a  battle game which one player need to destroy the opposing playe
 
 ## Target Platform
 DirectX: 9.0 above
+
 OS: Windows 7 above
+
 Do not support Linux
 
 ## Visual style
