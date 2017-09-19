@@ -13,16 +13,21 @@ Program Designer:YangTeo
 
 # Overview of the gameplay
 ## Battleship game
-Battleship is a  battle game which one player need to destroy the opposing player. The target is to attack the opponent's entire fleet and using strategies to sunk the player's firepower. It also has both versions which are online and offline.Every player can choose own battleship what they want.
+Battleship is a  battle game which one player need to destroy the opposing player. The target is to attack the opponent's entire fleet and using strategies to sunk the player's firepower. It also has both versions which are online and offline.Every player can choose own battleship what you want.
+
+## Target Platform
+DirectX: 9.0 above
+OS: Windows 7 above
+Do not support Linux
 
 ## Visual style
-Using start-of-art 3D Technology to design model.
+Start-of-art 3D technology models design , the visual is more excellent gorgeous effect.
 ![](wiki/battleship1.jpg)
 ![](wiki/battleship2.jpg)
 
 
 ## Audio style
-An advanced sonar apprehend which creates explode effects.
+Advanced explosive sonar reproduces real sound effects, three-dimensional surround bass.
 ![](wiki/battleship3.jpg)
 ![](wiki/battleship4.jpg)
 
