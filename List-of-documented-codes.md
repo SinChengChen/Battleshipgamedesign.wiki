@@ -1,4 +1,4 @@
-Fully documented code files:
+**Fully documented code files:**
 1.	DeplaymentController.vb
 2.	DiscoveryController.vb
 3.	EndingGameController.vb
@@ -19,7 +19,8 @@ Fully documented code files:
 18.	ShipName.vb
 19.	Tile.vb
 20.	TileView.vb
-Not fully documented code files:
+
+**Not fully documented code files:**
 1.	GameController.vb
 2.	GameLogic.vb
 3.	GameResources.vb
