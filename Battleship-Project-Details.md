@@ -58,4 +58,4 @@
   Used to shows the values that are viable for a given tile.  
 
 ### Extra files
-![](wiki/extra.jpg)
+![](wiki/extra_file.jpg)
