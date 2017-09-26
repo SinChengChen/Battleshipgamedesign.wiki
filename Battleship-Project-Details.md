@@ -55,7 +55,4 @@
 **Tile.vb**  
   Shows tile knows its location on the grid, if it is a ship and if it has been shot before.  
 **TileView.vb**  
-  Used to shows the values that are viable for a given tile.  
-
-### Extra files
-![](wiki/extra_file.jpg)
+  Used to shows the values that are viable for a given tile.
